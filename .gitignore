@@ -1,0 +1,26 @@
+# databases
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+
+# secrets
+.env
+*.env
+!.env.example
+secrets/
+passwords/
+token
+*.key
+*.pem
+credentials*
+
+# runtime
+venv/
+__pycache__/
+*.pyc
+logs/
+*.log
+backups/
+uploads/
